@@ -18,6 +18,23 @@ async function initChurchGallery() {
             return import('https://cdn.jsdelivr.net/npm/photoswipe@5/dist/photoswipe.esm.js');
         }
     });
+    lightbox.on('uiRegister', () => {
+        const gallery = lightbox.pswp;
+        gallery.ui.registerElement({
+            name: 'png',
+            order: 8,
+            isButton: true,
+            tagName: 'a',
+            html: 'PNG ↗',
+            onInit(link) {
+                link.target = '_blank';
+                link.rel = 'noopener';
+                gallery.on('change', () => {
+                    link.href = gallery.currSlide.data.element.href;
+                });
+            }
+        });
+    });
     lightbox.init();
 }
 

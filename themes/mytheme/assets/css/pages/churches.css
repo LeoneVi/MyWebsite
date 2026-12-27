@@ -22,6 +22,14 @@
     position: relative;
 }
 
+.pswp .pswp__button--png {
+    display: grid;
+    place-items: center;
+    width: auto;
+    padding: 0 1rem;
+    color: white;
+}
+
 .church-photo {
     width: 100%;
     aspect-ratio: 4 / 3;

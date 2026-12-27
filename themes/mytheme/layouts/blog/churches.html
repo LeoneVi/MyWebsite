@@ -42,10 +42,14 @@
 
 
       {{ range $i, $img := $files }}
+      {{ $display := $img.Process "webp q85" }}
+      {{ $png := $img.Process "png" }}
       <a
-              href="{{ $img.RelPermalink }}"
-              data-pswp-width="{{ $img.Width }}"
-              data-pswp-height="{{ $img.Height }}"
+              href="{{ $png.RelPermalink }}"
+              target="_blank" rel="noopener"
+              data-pswp-src="{{ $display.RelPermalink }}"
+              data-pswp-width="{{ $display.Width }}"
+              data-pswp-height="{{ $display.Height }}"
               {{ if ne $i 0 }}style="display:none"{{ end }}>
 
         {{ if eq $i 0 }}
