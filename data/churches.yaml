@@ -40,6 +40,12 @@ roman_catholic:
   tlm: true
 - name: Newman Catholic Center
   location: Amherst, MA
+- name: Our Lady of Czestochowa
+  date_visited: 2026-10-21
+  location: Turners Falls, MA
+- name: Our Mother of Perpetual Help Chapel
+  location: Northfield, MA
+  date_visited: 2026-10-18
 - name: Parrocchia di Santa Maria Assunta
   location: Val Gardena, Italy
 - name: Saint Leonard of Port Maurice Parish
