@@ -131,17 +131,6 @@
     color: var(--color-muted);
 }
 
-.piano-song-status {
-    padding: .3rem .55rem;
-    border: 1px solid var(--color-glaucous);
-    border-radius: 999px;
-    color: var(--color-muted);
-    font-size: .72rem;
-    letter-spacing: .04em;
-    text-transform: uppercase;
-    white-space: nowrap;
-}
-
 .piano-song-status.is-complete {
     border-color: var(--color-ivory);
     color: var(--color-ivory);

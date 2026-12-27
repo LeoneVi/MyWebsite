@@ -2,7 +2,6 @@
 title: Valsa em Lá Menor, B.150
 layout: piano
 author: Frédéric Chopin
-completed: false
 audio: /piano/waltz-in-a-minor.wav
 weight: 3
 ---

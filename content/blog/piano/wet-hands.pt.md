@@ -2,7 +2,6 @@
 title: Wet Hands
 layout: piano
 author: C418
-completed: true
 audio: /piano/wet-hands.wav
 weight: 2
 ---
