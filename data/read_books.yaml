@@ -1,3 +1,15 @@
+- isbn: '9781506711980'
+  work_id: OL20066940W
+  review: null
+  rating: 5
+  date_read: '2026-09-20'
+  meta:
+    title: Berserk Deluxe Volume 1
+    author: 三浦建太郎, Jason DeAngelis
+    page_count: 696
+    tags:
+      - nonfiction
+      - manga
 - isbn: '9781982195151'
   work_id: OL27299920W
   review: null
@@ -5,11 +17,11 @@
   date_read: '2026-09-01'
   meta:
     title: The Pasta Queen
-    author: 'Nadia Caterina Munno'
+    author: Nadia Caterina Munno
     page_count: 288
     tags:
-      - nonfiction
-      - cookbook
+    - nonfiction
+    - cookbook
 - isbn: '9994674188'
   work_id: OL9207514M
   date_read: '2026-08-30'
